@@ -1,12 +1,12 @@
-# Hi, I'm Dounia 👋
+# Hi, I'm Dounia 
 
 **AI Engineer & PhD researcher in Explainable AI** — I build AI assistants that understand customers in **French, Arabic and Moroccan Darija** (including Arabizi).
 
-🇫🇷 *Ingénieure IA et doctorante en IA explicable — je conçois des assistants intelligents qui comprennent le français, l'arabe et la darija.*
+*Ingénieure IA et doctorante en IA explicable — je conçois des assistants intelligents qui comprennent le français, l'arabe et la darija.*
 
 ---
 
-### 🧠 What I do
+###  What I do
 
 - **LLM chatbots & assistants** — customer support, FAQ & document Q&A (RAG)
 - **Arabic / Darija / French NLP** — sentiment analysis, emotion detection, code-switching
@@ -14,14 +14,14 @@
 - **Backends & APIs** — FastAPI, Django REST, real-time apps (WebSockets)
 - **Data science** — predictive modeling, dashboards, time series
 
-### 🎓 Background
+###  Background
 
 - **PhD candidate** — Explainable AI for sentiment analysis & emotion detection in texts, Machine Intelligence Lab, FST Mohammedia (Hassan II University of Casablanca)
 - **Master's in Distributed Systems & AI** — ENSET Mohammedia
 - **Data Scientist intern — OCP Group**: predictive maintenance of mining equipment (LSTM, CNN, SARIMAX), real-time alerting dashboard
 - **IT & AI Engineer — TamTech Solution**: virtual meeting platforms with live transcription, translation and text-to-speech (Whisper, TTS), e-learning platform, HR intranet
 
-### 🛠️ Tech stack
+###  Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
@@ -34,14 +34,14 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### 🚀 Currently building
+###  Currently building
 
 **Darija Support Bot** — an open-source customer-support assistant that understands Darija, Arabizi and French, detects customer emotions, and *explains* why. *(in progress)*
 
-### 🌍 Languages
+###  Languages
 
 Arabic · Moroccan Darija · French · English
 
-### 📫 Let's work together
+###  Let's work together
 
 Open to freelance projects: AI chatbots, NLP for Arabic & Darija, automation, APIs.
