@@ -36,7 +36,7 @@
 
 ###  Currently building
 
-**Darija Support Bot** — an open-source customer-support assistant that understands Darija, Arabizi and French, detects customer emotions, and *explains* why. *(in progress)*
+**[Darija Support Bot](https://github.com/douniaelabbassi-dounia/darija-support-bot)** — an open-source customer-support assistant that understands Darija, Arabizi and French, detects customer emotions, and *explains* why.
 
 ###  Languages
 
